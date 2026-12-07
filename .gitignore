@@ -1,0 +1,24 @@
+# Game binary assets (NEVER commit copyrighted game data)
+*.BIN
+*.bin
+*.IDX
+*.idx
+*.xl19
+*.exe
+
+# Patcher backup, release staging & logs
+_wo4u_id_backup/
+release_assets/
+*.log
+
+# Python & PyInstaller build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.spec
+.venv/
+venv/
+.pytest_cache/
+tmp_dummy*/
